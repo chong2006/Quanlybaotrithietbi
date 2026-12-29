@@ -1,0 +1,15 @@
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\bin\Debug\net10.0\Cmms.DAL.deps.json
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\bin\Debug\net10.0\Cmms.DAL.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\bin\Debug\net10.0\Cmms.DAL.pdb
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\bin\Debug\net10.0\Cmms.Model.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\bin\Debug\net10.0\Cmms.Model.pdb
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.csproj.AssemblyReference.cache
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.GeneratedMSBuildEditorConfig.editorconfig
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.AssemblyInfoInputs.cache
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.AssemblyInfo.cs
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.csproj.CoreCompileInputs.cache
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.csproj.Up2Date
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\refint\Cmms.DAL.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\Cmms.DAL.pdb
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.DAL\obj\Debug\net10.0\ref\Cmms.DAL.dll

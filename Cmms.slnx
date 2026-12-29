@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Cmms.API/Cmms.API.csproj" />
+  <Project Path="Cmms.BLL/Cmms.BLL.csproj" />
+  <Project Path="Cmms.DAL/Cmms.DAL.csproj" />
+  <Project Path="Cmms.Model/Cmms.Model.csproj" />
+</Solution>

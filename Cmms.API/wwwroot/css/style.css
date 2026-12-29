@@ -1,0 +1,29 @@
+:root{--navy:#102a4c;--blue:#1d6fdc;--bg:#f3f5f8;--line:#dde3ec;--green:#17864b;--orange:#c96a00;--red:#c93434}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/1.5 'Be Vietnam Pro',sans-serif;background:var(--bg);color:#1c2736}
+.sidebar{position:fixed;top:0;bottom:0;left:0;width:230px;background:var(--navy);color:#fff;padding:16px 10px;overflow:auto}
+.sidebar h2{padding:0 10px 16px}
+.sidebar a,.sidebar span{display:flex;gap:10px;align-items:center;padding:10px;border-radius:6px;color:#dce6f5;text-decoration:none}
+.sidebar a:hover,.sidebar a.active{background:var(--blue);color:#fff}
+.sidebar span{opacity:.45}
+header{margin-left:230px;background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;gap:14px;align-items:center}
+header h1{font-size:19px}
+#menuBtn{display:none}
+main{margin-left:230px;padding:24px}
+.box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+input,select,textarea{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.btn{font:inherit;border:0;border-radius:6px;padding:8px 14px;background:var(--blue);color:#fff;cursor:pointer}
+.btn.light{background:#e7ecf4;color:var(--navy)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.badge{padding:3px 9px;border-radius:20px;font-size:12px;background:#e7ecf4}
+.green{color:var(--green)}.orange{color:var(--orange)}.redt{color:var(--red)}
+.pager{display:flex;gap:6px;justify-content:flex-end;margin-top:12px}
+.modal{position:fixed;top:0;bottom:0;left:0;right:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:14px;z-index:5}
+.modal .box{width:640px;max-height:90vh;overflow:auto}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.form label{display:flex;flex-direction:column;gap:3px}.form .full{grid-column:1/-1}
+.toast{position:fixed;right:18px;bottom:18px;padding:12px 18px;border-radius:6px;color:#fff;background:var(--green);z-index:9}
+.toast.error{background:var(--red)}

@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Cmms.API": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5080",
+      "launchBrowser": true,
+      "launchUrl": "login.html",
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    }
+  }
+}

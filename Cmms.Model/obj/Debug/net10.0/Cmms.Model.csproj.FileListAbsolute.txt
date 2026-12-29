@@ -1,0 +1,12 @@
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\bin\Debug\net10.0\Cmms.Model.deps.json
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\bin\Debug\net10.0\Cmms.Model.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\bin\Debug\net10.0\Cmms.Model.pdb
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.GeneratedMSBuildEditorConfig.editorconfig
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.AssemblyInfoInputs.cache
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.AssemblyInfo.cs
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.csproj.CoreCompileInputs.cache
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\refint\Cmms.Model.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.pdb
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\ref\Cmms.Model.dll
+A:\phát triển phần mềm hướng dịch vụ\BTL_QLyBaotriThietbi\Cmms\Cmms.Model\obj\Debug\net10.0\Cmms.Model.csproj.Up2Date

@@ -1,0 +1,8 @@
+@media(max-width:1200px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){
+ .sidebar{display:none;z-index:4}.sidebar.open{display:block}
+ header,main{margin-left:0}main{padding:14px}
+ header{position:relative;z-index:4}.sidebar{top:62px}
+ #menuBtn{display:block}.grid2,.form{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
+}
+@media print{.sidebar,header,.toolbar{display:none}main{margin:0}.grid2{grid-template-columns:1fr}}
